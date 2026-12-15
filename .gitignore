@@ -1,0 +1,15 @@
+# Node.js
+node_modules/
+dist/
+npm-debug.log*
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# Godot
+.godot/
+export.cfg
+export_presets.cfg
+
